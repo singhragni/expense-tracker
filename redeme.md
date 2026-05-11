@@ -9,7 +9,7 @@ Create Spec document manually
 Review the spec document
 Save the spec document in .claude/specs folder by the name of 01-database-setup01
 Enter Plan mode and create a plan based in the spec document
-    Read .claude/spec/01-database-setup.md and the existing .database/db.py and 
+    Read .claude/spec/01-database-specs-setup.md and the existing .database/db.py and 
 Implemnt the plan - review edits Manually 
 validagte the implmentation againsgt the spec document 
 Iterate it required

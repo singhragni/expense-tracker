@@ -1,0 +1,61 @@
+Add two links to the footer in @template/base.html:
+
+- "Terms and Conditions"
+- "Privicy Policy"
+
+Both should be plain text links , no special styling needed for now.
+
+Point both to "#" as placeholder hrefs since the page don't exist yet.
+
+Do not modifiy anything else on the page.
+
+
+git commit -m "landing  and terms and policy link to footer"
+
+
+Create a "Terms and Conditions" page in Spendly.
+
+
+#------------------------------------
+ 
+Create a " Terms and Conditions page for Spendly
+1. Add a new route in [@app.py]:
+Get /terms ->render template/terms.html
+2. Create template/terms.html with generic terms and conditions contnent use appropriate for a person expense tracking trackeing app.
+Include sections like: Accept the terms and conditions 
+
+3 In @templates/base.html update the "Terms and conditions" footer link href from # to "/terms".
+
+
+#------------------
+
+Create policy Page  for spendly 
+1. Add
+ a new route in [@app.py]:
+ get /policy - render templates/policy.html
+ 2 Create templates/policy.html page with generic polices
+ 3. In @templates/base.html update the "Privacy Policy" footer link hre f fron # to "/policy".
+ aLSO MAKE SURE THE APPEARENCE OF @templates/policy.html match the websites theme 
+
+
+ #-----------------
+
+ Modifiy only the hero section in @templates/landling.html and @static/css/landing.css 
+ to match this image exactly .do not touch anyy other part of the page.
+
+
+# --------------
+
+Add a model to @templates/landing.html that opens when the user clicks
+"See how it works".
+
+Requirments:
+- Clicking "See how it works' open a modal overlay 
+- Modal contains an embedded YouTube video (Use any placeholder YouTube URL for now , I will replace it later)
+- Video should be playable inside the model
+- Clicking the close button OR Clicking Outside the model closedd it 
+- When close the model video should stop playing(not playing in background)
+- Np page any JS or dependencies only van ila JS only , Since We are not using any JS framwork in this project
+Do not modifiy any other part of the page/
+
+git commit -m "landing:add YouTube modal on see how it work "
